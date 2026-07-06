@@ -1,0 +1,2221 @@
+{
+  "THOOTHUKUDI": {
+    "locuuid": "d5ad64ab-1c2e-49d4-a7c5-8c568126e3fd",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "THOOTHUKUDI",
+    "loctype": "DISTRICT"
+  },
+  "THOOTHUKUDI_ERAL": {
+    "locuuid": "5ff84bb5-1021-4cb4-8913-de329c6c0911",
+    "parentuuid": "d5ad64ab-1c2e-49d4-a7c5-8c568126e3fd",
+    "state": "Tamil Nadu",
+    "district": "THOOTHUKUDI",
+    "loctype": "TALUK"
+  },
+  "THOOTHUKUDI_ETTAYAPURAM": {
+    "locuuid": "0316fe04-718c-436f-a7cd-1a7d13f1ca04",
+    "parentuuid": "d5ad64ab-1c2e-49d4-a7c5-8c568126e3fd",
+    "state": "Tamil Nadu",
+    "district": "THOOTHUKUDI",
+    "loctype": "TALUK"
+  },
+  "THOOTHUKUDI_KAYATTAR": {
+    "locuuid": "ba8200b5-7962-4230-b9e0-91bda42b175b",
+    "parentuuid": "d5ad64ab-1c2e-49d4-a7c5-8c568126e3fd",
+    "state": "Tamil Nadu",
+    "district": "THOOTHUKUDI",
+    "loctype": "TALUK"
+  },
+  "THOOTHUKUDI_KOVILPATTY": {
+    "locuuid": "313caf8b-3160-4cfc-9634-5506d05a29ad",
+    "parentuuid": "d5ad64ab-1c2e-49d4-a7c5-8c568126e3fd",
+    "state": "Tamil Nadu",
+    "district": "THOOTHUKUDI",
+    "loctype": "TALUK"
+  },
+  "THOOTHUKUDI_OTTAPIDARAM": {
+    "locuuid": "1cbbb65f-96b9-4017-b12d-9dd52ea2cec8",
+    "parentuuid": "d5ad64ab-1c2e-49d4-a7c5-8c568126e3fd",
+    "state": "Tamil Nadu",
+    "district": "THOOTHUKUDI",
+    "loctype": "TALUK"
+  },
+  "THOOTHUKUDI_SATTANKULAM": {
+    "locuuid": "f698852d-7f9e-4c89-b7c9-c914df6b018f",
+    "parentuuid": "d5ad64ab-1c2e-49d4-a7c5-8c568126e3fd",
+    "state": "Tamil Nadu",
+    "district": "THOOTHUKUDI",
+    "loctype": "TALUK"
+  },
+  "THOOTHUKUDI_SRIVAIKUNDAM": {
+    "locuuid": "1faf4621-d7b3-4dc4-b5de-73d1fddd8d65",
+    "parentuuid": "d5ad64ab-1c2e-49d4-a7c5-8c568126e3fd",
+    "state": "Tamil Nadu",
+    "district": "THOOTHUKUDI",
+    "loctype": "TALUK"
+  },
+  "THOOTHUKUDI_TIRUCHENDUR": {
+    "locuuid": "8b5df9ce-1c48-4719-9e78-e0c5b106f7db",
+    "parentuuid": "d5ad64ab-1c2e-49d4-a7c5-8c568126e3fd",
+    "state": "Tamil Nadu",
+    "district": "THOOTHUKUDI",
+    "loctype": "TALUK"
+  },
+  "THOOTHUKUDI_VILATHIKULAM": {
+    "locuuid": "a0c9559b-1864-4f06-a314-7cdb7926cc26",
+    "parentuuid": "d5ad64ab-1c2e-49d4-a7c5-8c568126e3fd",
+    "state": "Tamil Nadu",
+    "district": "THOOTHUKUDI",
+    "loctype": "TALUK"
+  },
+  "NAMAKKAL": {
+    "locuuid": "8c289400-6586-426b-9f03-ab7b15563d24",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "NAMAKKAL",
+    "loctype": "DISTRICT"
+  },
+  "NAMAKKAL_KUMARAPALAYAM": {
+    "locuuid": "f805b39b-6441-4927-925d-469c0a2fa74c",
+    "parentuuid": "8c289400-6586-426b-9f03-ab7b15563d24",
+    "state": "Tamil Nadu",
+    "district": "NAMAKKAL",
+    "loctype": "TALUK"
+  },
+  "NAMAKKAL_KOLLI HILLS": {
+    "locuuid": "d939d3b8-ac56-4a65-a43e-210118319270",
+    "parentuuid": "8c289400-6586-426b-9f03-ab7b15563d24",
+    "state": "Tamil Nadu",
+    "district": "NAMAKKAL",
+    "loctype": "TALUK"
+  },
+  "NAMAKKAL_MOHANUR": {
+    "locuuid": "bc61dfbb-6b8c-4853-a430-0d8b9052db62",
+    "parentuuid": "8c289400-6586-426b-9f03-ab7b15563d24",
+    "state": "Tamil Nadu",
+    "district": "NAMAKKAL",
+    "loctype": "TALUK"
+  },
+  "NAMAKKAL_PARAMATHI VELUR": {
+    "locuuid": "7aa04113-56e9-4b25-aff6-20722b7de140",
+    "parentuuid": "8c289400-6586-426b-9f03-ab7b15563d24",
+    "state": "Tamil Nadu",
+    "district": "NAMAKKAL",
+    "loctype": "TALUK"
+  },
+  "NAMAKKAL_RASIPURAM": {
+    "locuuid": "7bf1980d-e115-4d37-89f1-74f8dac0785e",
+    "parentuuid": "8c289400-6586-426b-9f03-ab7b15563d24",
+    "state": "Tamil Nadu",
+    "district": "NAMAKKAL",
+    "loctype": "TALUK"
+  },
+  "NAMAKKAL_SENDAMANGALAM": {
+    "locuuid": "37387d8c-8b84-48d2-83e9-d9547d7c6f25",
+    "parentuuid": "8c289400-6586-426b-9f03-ab7b15563d24",
+    "state": "Tamil Nadu",
+    "district": "NAMAKKAL",
+    "loctype": "TALUK"
+  },
+  "NAMAKKAL_TIRUCHENGODE": {
+    "locuuid": "8279bb22-0604-4e63-8c71-3cb427061fd0",
+    "parentuuid": "8c289400-6586-426b-9f03-ab7b15563d24",
+    "state": "Tamil Nadu",
+    "district": "NAMAKKAL",
+    "loctype": "TALUK"
+  },
+  "TENKASI": {
+    "locuuid": "babce2e4-aad9-4f2f-966f-8022400b89bc",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "TENKASI",
+    "loctype": "DISTRICT"
+  },
+  "TENKASI_ALANGULAM": {
+    "locuuid": "a1103492-09f3-4544-8a87-20bb05910f64",
+    "parentuuid": "babce2e4-aad9-4f2f-966f-8022400b89bc",
+    "state": "Tamil Nadu",
+    "district": "TENKASI",
+    "loctype": "TALUK"
+  },
+  "TENKASI_KADAYANALLUR": {
+    "locuuid": "26b2336e-a645-4800-95d1-fdd211deeaa3",
+    "parentuuid": "babce2e4-aad9-4f2f-966f-8022400b89bc",
+    "state": "Tamil Nadu",
+    "district": "TENKASI",
+    "loctype": "TALUK"
+  },
+  "TENKASI_SANKARANKOVIL": {
+    "locuuid": "c678f059-dde1-4397-8b54-a441d1f6a47e",
+    "parentuuid": "babce2e4-aad9-4f2f-966f-8022400b89bc",
+    "state": "Tamil Nadu",
+    "district": "TENKASI",
+    "loctype": "TALUK"
+  },
+  "TENKASI_SENGOTTAI": {
+    "locuuid": "52102aad-ed0a-4a0b-8067-9ab61c39aaae",
+    "parentuuid": "babce2e4-aad9-4f2f-966f-8022400b89bc",
+    "state": "Tamil Nadu",
+    "district": "TENKASI",
+    "loctype": "TALUK"
+  },
+  "TENKASI_SIVAGIRI": {
+    "locuuid": "8d580e1c-201b-452a-98bb-18211e1f7102",
+    "parentuuid": "babce2e4-aad9-4f2f-966f-8022400b89bc",
+    "state": "Tamil Nadu",
+    "district": "TENKASI",
+    "loctype": "TALUK"
+  },
+  "TENKASI_THIRUVENGADAM": {
+    "locuuid": "c86a6a8f-3cc0-4ea4-89d0-cb7ea17b4bb3",
+    "parentuuid": "babce2e4-aad9-4f2f-966f-8022400b89bc",
+    "state": "Tamil Nadu",
+    "district": "TENKASI",
+    "loctype": "TALUK"
+  },
+  "TENKASI_VIRAKERALAMPUDUR": {
+    "locuuid": "be9b531c-4d2b-4619-8734-c62584103ff7",
+    "parentuuid": "babce2e4-aad9-4f2f-966f-8022400b89bc",
+    "state": "Tamil Nadu",
+    "district": "TENKASI",
+    "loctype": "TALUK"
+  },
+  "VELLORE": {
+    "locuuid": "161b1ce6-66a4-46c2-a4f7-e262f5a3b06f",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "VELLORE",
+    "loctype": "DISTRICT"
+  },
+  "VELLORE_ANAIKKATTU": {
+    "locuuid": "153621b4-72c2-4c97-9175-d4836a06d23c",
+    "parentuuid": "161b1ce6-66a4-46c2-a4f7-e262f5a3b06f",
+    "state": "Tamil Nadu",
+    "district": "VELLORE",
+    "loctype": "TALUK"
+  },
+  "VELLORE_GUDIYATTAM": {
+    "locuuid": "3b49f7ed-c721-48c8-980e-772a514fa1fa",
+    "parentuuid": "161b1ce6-66a4-46c2-a4f7-e262f5a3b06f",
+    "state": "Tamil Nadu",
+    "district": "VELLORE",
+    "loctype": "TALUK"
+  },
+  "VELLORE_K V KUPPAM": {
+    "locuuid": "4920db90-2a25-47d8-acde-9769ac8b3bf1",
+    "parentuuid": "161b1ce6-66a4-46c2-a4f7-e262f5a3b06f",
+    "state": "Tamil Nadu",
+    "district": "VELLORE",
+    "loctype": "TALUK"
+  },
+  "VELLORE_KATPADI": {
+    "locuuid": "91e05d7f-44a4-4418-ab58-6076855ad535",
+    "parentuuid": "161b1ce6-66a4-46c2-a4f7-e262f5a3b06f",
+    "state": "Tamil Nadu",
+    "district": "VELLORE",
+    "loctype": "TALUK"
+  },
+  "VELLORE_PERNAMBUT": {
+    "locuuid": "01fe4d0d-4a9c-4390-8e18-d628dabc2d74",
+    "parentuuid": "161b1ce6-66a4-46c2-a4f7-e262f5a3b06f",
+    "state": "Tamil Nadu",
+    "district": "VELLORE",
+    "loctype": "TALUK"
+  },
+  "KRISHNAGIRI": {
+    "locuuid": "0a062167-2fdd-45f5-a3f7-de6223e6532b",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "KRISHNAGIRI",
+    "loctype": "DISTRICT"
+  },
+  "KRISHNAGIRI_UTHANGARAI": {
+    "locuuid": "b74a6541-ab9a-4564-8597-1874e0c80640",
+    "parentuuid": "0a062167-2fdd-45f5-a3f7-de6223e6532b",
+    "state": "Tamil Nadu",
+    "district": "KRISHNAGIRI",
+    "loctype": "TALUK"
+  },
+  "KRISHNAGIRI_POCHAMPALLI": {
+    "locuuid": "dc183b2a-2ef7-47f4-890f-47352a479d11",
+    "parentuuid": "0a062167-2fdd-45f5-a3f7-de6223e6532b",
+    "state": "Tamil Nadu",
+    "district": "KRISHNAGIRI",
+    "loctype": "TALUK"
+  },
+  "KRISHNAGIRI_DENKANIKOTTAI": {
+    "locuuid": "afe73228-46ce-41fd-9cbc-345731fb8fe7",
+    "parentuuid": "0a062167-2fdd-45f5-a3f7-de6223e6532b",
+    "state": "Tamil Nadu",
+    "district": "KRISHNAGIRI",
+    "loctype": "TALUK"
+  },
+  "KRISHNAGIRI_ANCHETTY": {
+    "locuuid": "c204708d-39b3-4fa6-8062-4fbc76d7c2b3",
+    "parentuuid": "0a062167-2fdd-45f5-a3f7-de6223e6532b",
+    "state": "Tamil Nadu",
+    "district": "KRISHNAGIRI",
+    "loctype": "TALUK"
+  },
+  "KRISHNAGIRI_BARGUR": {
+    "locuuid": "67b65b1f-cc2d-4aa7-8625-6992743c7eb3",
+    "parentuuid": "0a062167-2fdd-45f5-a3f7-de6223e6532b",
+    "state": "Tamil Nadu",
+    "district": "KRISHNAGIRI",
+    "loctype": "TALUK"
+  },
+  "KRISHNAGIRI_HOSUR": {
+    "locuuid": "f40f4308-7f84-4e92-a8da-da19fcba2401",
+    "parentuuid": "0a062167-2fdd-45f5-a3f7-de6223e6532b",
+    "state": "Tamil Nadu",
+    "district": "KRISHNAGIRI",
+    "loctype": "TALUK"
+  },
+  "KRISHNAGIRI_SHOOLAGIRI": {
+    "locuuid": "e8d77828-22ff-4505-afb6-7397bf154d78",
+    "parentuuid": "0a062167-2fdd-45f5-a3f7-de6223e6532b",
+    "state": "Tamil Nadu",
+    "district": "KRISHNAGIRI",
+    "loctype": "TALUK"
+  },
+  "NAGAPATTINAM": {
+    "locuuid": "099b90e7-dca7-42d9-9c53-1b7b9fe9075c",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "NAGAPATTINAM",
+    "loctype": "DISTRICT"
+  },
+  "NAGAPATTINAM_KILVELUR": {
+    "locuuid": "65dc7a95-d233-435b-91a2-4be110294b1d",
+    "parentuuid": "099b90e7-dca7-42d9-9c53-1b7b9fe9075c",
+    "state": "Tamil Nadu",
+    "district": "NAGAPATTINAM",
+    "loctype": "TALUK"
+  },
+  "NAGAPATTINAM_THIRUKKUVALAI": {
+    "locuuid": "6bb8be16-9423-478d-a58e-79db45d542ea",
+    "parentuuid": "099b90e7-dca7-42d9-9c53-1b7b9fe9075c",
+    "state": "Tamil Nadu",
+    "district": "NAGAPATTINAM",
+    "loctype": "TALUK"
+  },
+  "NAGAPATTINAM_VEDARANYAM": {
+    "locuuid": "5cf21355-840f-4edd-878c-0e0bdc14e15a",
+    "parentuuid": "099b90e7-dca7-42d9-9c53-1b7b9fe9075c",
+    "state": "Tamil Nadu",
+    "district": "NAGAPATTINAM",
+    "loctype": "TALUK"
+  },
+  "RANIPET": {
+    "locuuid": "fd7a00fc-a284-4478-868e-f942c7aadacd",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "RANIPET",
+    "loctype": "DISTRICT"
+  },
+  "RANIPET_ARAKKONAM": {
+    "locuuid": "ecf9e6de-34a3-4c8a-88fd-630ab94fbc93",
+    "parentuuid": "fd7a00fc-a284-4478-868e-f942c7aadacd",
+    "state": "Tamil Nadu",
+    "district": "RANIPET",
+    "loctype": "TALUK"
+  },
+  "RANIPET_ARCOT": {
+    "locuuid": "b7f38db7-4dbf-4c71-925a-56a61437f1d2",
+    "parentuuid": "fd7a00fc-a284-4478-868e-f942c7aadacd",
+    "state": "Tamil Nadu",
+    "district": "RANIPET",
+    "loctype": "TALUK"
+  },
+  "RANIPET_KALAVAI": {
+    "locuuid": "a353f7f6-b89f-439d-b240-a9e7378e06d3",
+    "parentuuid": "fd7a00fc-a284-4478-868e-f942c7aadacd",
+    "state": "Tamil Nadu",
+    "district": "RANIPET",
+    "loctype": "TALUK"
+  },
+  "RANIPET_NEMILI": {
+    "locuuid": "41a3a69d-1967-465c-8846-2bffd8e6b2fc",
+    "parentuuid": "fd7a00fc-a284-4478-868e-f942c7aadacd",
+    "state": "Tamil Nadu",
+    "district": "RANIPET",
+    "loctype": "TALUK"
+  },
+  "RANIPET_SHOLINGUR": {
+    "locuuid": "5e4a144a-aa26-4bc2-8628-89b5b7c1e67b",
+    "parentuuid": "fd7a00fc-a284-4478-868e-f942c7aadacd",
+    "state": "Tamil Nadu",
+    "district": "RANIPET",
+    "loctype": "TALUK"
+  },
+  "RANIPET_WALAJAPET": {
+    "locuuid": "57d388f0-c7aa-4559-b56f-0d3af96793a7",
+    "parentuuid": "fd7a00fc-a284-4478-868e-f942c7aadacd",
+    "state": "Tamil Nadu",
+    "district": "RANIPET",
+    "loctype": "TALUK"
+  },
+  "PERAMBALUR": {
+    "locuuid": "39174651-7420-4fd0-8f1b-af3a1d7177d5",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "PERAMBALUR",
+    "loctype": "DISTRICT"
+  },
+  "PERAMBALUR_ALATHUR": {
+    "locuuid": "2a34c3be-ea62-4d69-b144-22b1b341acd5",
+    "parentuuid": "39174651-7420-4fd0-8f1b-af3a1d7177d5",
+    "state": "Tamil Nadu",
+    "district": "PERAMBALUR",
+    "loctype": "TALUK"
+  },
+  "PERAMBALUR_KUNNAM": {
+    "locuuid": "4931bf39-c3fe-4962-9550-ae68b8f0dbc9",
+    "parentuuid": "39174651-7420-4fd0-8f1b-af3a1d7177d5",
+    "state": "Tamil Nadu",
+    "district": "PERAMBALUR",
+    "loctype": "TALUK"
+  },
+  "PERAMBALUR_VEPPANTHATTAI": {
+    "locuuid": "adaeaa18-1f54-4d7a-9026-b008b67e52d9",
+    "parentuuid": "39174651-7420-4fd0-8f1b-af3a1d7177d5",
+    "state": "Tamil Nadu",
+    "district": "PERAMBALUR",
+    "loctype": "TALUK"
+  },
+  "TIRUVANNAMALAI": {
+    "locuuid": "324cd1ba-361f-4134-bafc-b0dc32b13306",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "TIRUVANNAMALAI",
+    "loctype": "DISTRICT"
+  },
+  "TIRUVANNAMALAI_ARNI": {
+    "locuuid": "2cce7b98-b0f5-4e63-a0ed-42fb4dd0151e",
+    "parentuuid": "324cd1ba-361f-4134-bafc-b0dc32b13306",
+    "state": "Tamil Nadu",
+    "district": "TIRUVANNAMALAI",
+    "loctype": "TALUK"
+  },
+  "TIRUVANNAMALAI_CHENGAM": {
+    "locuuid": "dd2dc684-8058-49f7-bd95-4fa22aff8a56",
+    "parentuuid": "324cd1ba-361f-4134-bafc-b0dc32b13306",
+    "state": "Tamil Nadu",
+    "district": "TIRUVANNAMALAI",
+    "loctype": "TALUK"
+  },
+  "TIRUVANNAMALAI_CHETPET": {
+    "locuuid": "212ba111-6a58-4c79-8c47-feac3e227c1a",
+    "parentuuid": "324cd1ba-361f-4134-bafc-b0dc32b13306",
+    "state": "Tamil Nadu",
+    "district": "TIRUVANNAMALAI",
+    "loctype": "TALUK"
+  },
+  "TIRUVANNAMALAI_CHEYYAR": {
+    "locuuid": "e5ce3f8a-6835-463e-9818-2bf5c77d4ff8",
+    "parentuuid": "324cd1ba-361f-4134-bafc-b0dc32b13306",
+    "state": "Tamil Nadu",
+    "district": "TIRUVANNAMALAI",
+    "loctype": "TALUK"
+  },
+  "TIRUVANNAMALAI_JAMUNAMARATHUR": {
+    "locuuid": "20be1987-6f03-489a-8d9b-55b909ba0674",
+    "parentuuid": "324cd1ba-361f-4134-bafc-b0dc32b13306",
+    "state": "Tamil Nadu",
+    "district": "TIRUVANNAMALAI",
+    "loctype": "TALUK"
+  },
+  "TIRUVANNAMALAI_KALASAPAKKAM": {
+    "locuuid": "fa818cb4-f1c1-41a5-8d32-0e481c44ab2a",
+    "parentuuid": "324cd1ba-361f-4134-bafc-b0dc32b13306",
+    "state": "Tamil Nadu",
+    "district": "TIRUVANNAMALAI",
+    "loctype": "TALUK"
+  },
+  "TIRUVANNAMALAI_KILPENNATHUR": {
+    "locuuid": "1d2ae2c9-8eb3-40a5-9bd7-3d2e4a269308",
+    "parentuuid": "324cd1ba-361f-4134-bafc-b0dc32b13306",
+    "state": "Tamil Nadu",
+    "district": "TIRUVANNAMALAI",
+    "loctype": "TALUK"
+  },
+  "TIRUVANNAMALAI_POLUR": {
+    "locuuid": "814a0575-15e2-469f-b6bd-cb5a075d317f",
+    "parentuuid": "324cd1ba-361f-4134-bafc-b0dc32b13306",
+    "state": "Tamil Nadu",
+    "district": "TIRUVANNAMALAI",
+    "loctype": "TALUK"
+  },
+  "TIRUVANNAMALAI_THANDRAMPET": {
+    "locuuid": "8c99a0c3-11a4-4a6b-bea8-fbf68c1f5699",
+    "parentuuid": "324cd1ba-361f-4134-bafc-b0dc32b13306",
+    "state": "Tamil Nadu",
+    "district": "TIRUVANNAMALAI",
+    "loctype": "TALUK"
+  },
+  "TIRUVANNAMALAI_VANDAVASI": {
+    "locuuid": "c840f959-273d-4221-91d5-211ec1550d53",
+    "parentuuid": "324cd1ba-361f-4134-bafc-b0dc32b13306",
+    "state": "Tamil Nadu",
+    "district": "TIRUVANNAMALAI",
+    "loctype": "TALUK"
+  },
+  "TIRUVANNAMALAI_VEMBAKKAM": {
+    "locuuid": "30633a3b-d268-4379-bb23-6890691b5e87",
+    "parentuuid": "324cd1ba-361f-4134-bafc-b0dc32b13306",
+    "state": "Tamil Nadu",
+    "district": "TIRUVANNAMALAI",
+    "loctype": "TALUK"
+  },
+  "DINDIGUL": {
+    "locuuid": "bbee7054-c0e2-4cd2-9027-d620b0acca95",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "DINDIGUL",
+    "loctype": "DISTRICT"
+  },
+  "DINDIGUL_DINDIGUL WEST": {
+    "locuuid": "b467d71b-e51a-4f8e-9d97-f8732d7c31bd",
+    "parentuuid": "bbee7054-c0e2-4cd2-9027-d620b0acca95",
+    "state": "Tamil Nadu",
+    "district": "DINDIGUL",
+    "loctype": "TALUK"
+  },
+  "DINDIGUL_NATHAM": {
+    "locuuid": "e796018f-ef3e-4b22-a849-c55fcdde2de5",
+    "parentuuid": "bbee7054-c0e2-4cd2-9027-d620b0acca95",
+    "state": "Tamil Nadu",
+    "district": "DINDIGUL",
+    "loctype": "TALUK"
+  },
+  "DINDIGUL_ATHOOR": {
+    "locuuid": "491063c2-cb09-474b-a94b-4097de7a6096",
+    "parentuuid": "bbee7054-c0e2-4cd2-9027-d620b0acca95",
+    "state": "Tamil Nadu",
+    "district": "DINDIGUL",
+    "loctype": "TALUK"
+  },
+  "DINDIGUL_DINDIGUL EAST": {
+    "locuuid": "8995879f-dfdb-449e-9ce8-c43af2a62929",
+    "parentuuid": "bbee7054-c0e2-4cd2-9027-d620b0acca95",
+    "state": "Tamil Nadu",
+    "district": "DINDIGUL",
+    "loctype": "TALUK"
+  },
+  "DINDIGUL_GUJILIAMPARAI": {
+    "locuuid": "a6ac1a6d-5f65-4d43-9003-77b41792de43",
+    "parentuuid": "bbee7054-c0e2-4cd2-9027-d620b0acca95",
+    "state": "Tamil Nadu",
+    "district": "DINDIGUL",
+    "loctype": "TALUK"
+  },
+  "DINDIGUL_KODAIKANAL": {
+    "locuuid": "5efecde0-6714-4052-94a7-667ba6052b60",
+    "parentuuid": "bbee7054-c0e2-4cd2-9027-d620b0acca95",
+    "state": "Tamil Nadu",
+    "district": "DINDIGUL",
+    "loctype": "TALUK"
+  },
+  "DINDIGUL_NILAKOTTAI": {
+    "locuuid": "be68d6a7-0502-4ad2-8670-03e7ad47603c",
+    "parentuuid": "bbee7054-c0e2-4cd2-9027-d620b0acca95",
+    "state": "Tamil Nadu",
+    "district": "DINDIGUL",
+    "loctype": "TALUK"
+  },
+  "DINDIGUL_ODDENCHATRAM": {
+    "locuuid": "eca60e9a-31cb-4c2c-84d4-1337ad55ff1e",
+    "parentuuid": "bbee7054-c0e2-4cd2-9027-d620b0acca95",
+    "state": "Tamil Nadu",
+    "district": "DINDIGUL",
+    "loctype": "TALUK"
+  },
+  "DINDIGUL_PALANI": {
+    "locuuid": "30f7e16e-4175-4f78-a5b5-72b2a315adc4",
+    "parentuuid": "bbee7054-c0e2-4cd2-9027-d620b0acca95",
+    "state": "Tamil Nadu",
+    "district": "DINDIGUL",
+    "loctype": "TALUK"
+  },
+  "DINDIGUL_VEDASANDUR": {
+    "locuuid": "5d2720ad-d059-4f56-9491-4306e9f69cf3",
+    "parentuuid": "bbee7054-c0e2-4cd2-9027-d620b0acca95",
+    "state": "Tamil Nadu",
+    "district": "DINDIGUL",
+    "loctype": "TALUK"
+  },
+  "KARUR": {
+    "locuuid": "04b66e00-51df-4569-8a20-73e5fec18480",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "KARUR",
+    "loctype": "DISTRICT"
+  },
+  "KARUR_KRISHNARAYAPURAM": {
+    "locuuid": "080a6253-ddda-40d1-bbe9-36f27c01ec6f",
+    "parentuuid": "04b66e00-51df-4569-8a20-73e5fec18480",
+    "state": "Tamil Nadu",
+    "district": "KARUR",
+    "loctype": "TALUK"
+  },
+  "KARUR_MANMANGALAM": {
+    "locuuid": "ea83434e-4ac7-44b8-9b6d-5254d762cea6",
+    "parentuuid": "04b66e00-51df-4569-8a20-73e5fec18480",
+    "state": "Tamil Nadu",
+    "district": "KARUR",
+    "loctype": "TALUK"
+  },
+  "KARUR_ARAVAKURICHI": {
+    "locuuid": "4507f0ba-2f61-4c48-85ae-71902afca71c",
+    "parentuuid": "04b66e00-51df-4569-8a20-73e5fec18480",
+    "state": "Tamil Nadu",
+    "district": "KARUR",
+    "loctype": "TALUK"
+  },
+  "KARUR_KADAVUR": {
+    "locuuid": "5fa68009-b150-4a13-be73-e5aa58314a9d",
+    "parentuuid": "04b66e00-51df-4569-8a20-73e5fec18480",
+    "state": "Tamil Nadu",
+    "district": "KARUR",
+    "loctype": "TALUK"
+  },
+  "KARUR_KULITHALAI": {
+    "locuuid": "834a842e-914e-42e4-836c-b67d50a8b96c",
+    "parentuuid": "04b66e00-51df-4569-8a20-73e5fec18480",
+    "state": "Tamil Nadu",
+    "district": "KARUR",
+    "loctype": "TALUK"
+  },
+  "KARUR_PUGALUR": {
+    "locuuid": "d76a3df1-395e-4208-be14-355c753c0cb0",
+    "parentuuid": "04b66e00-51df-4569-8a20-73e5fec18480",
+    "state": "Tamil Nadu",
+    "district": "KARUR",
+    "loctype": "TALUK"
+  },
+  "KANCHEEPURAM": {
+    "locuuid": "92e1051a-c7cb-4ebc-8722-97e3e8f0ecb2",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "KANCHEEPURAM",
+    "loctype": "DISTRICT"
+  },
+  "KANCHEEPURAM_WALAJABAD": {
+    "locuuid": "a7bc25c1-e31c-4b8d-869d-980b73b04c47",
+    "parentuuid": "92e1051a-c7cb-4ebc-8722-97e3e8f0ecb2",
+    "state": "Tamil Nadu",
+    "district": "KANCHEEPURAM",
+    "loctype": "TALUK"
+  },
+  "KANCHEEPURAM_KUNDRATHUR": {
+    "locuuid": "ccd15fa7-716b-4f43-aa0b-a9936d6afd37",
+    "parentuuid": "92e1051a-c7cb-4ebc-8722-97e3e8f0ecb2",
+    "state": "Tamil Nadu",
+    "district": "KANCHEEPURAM",
+    "loctype": "TALUK"
+  },
+  "KANCHEEPURAM_SRIPERUMBUDUR": {
+    "locuuid": "ff501211-774b-459d-857e-98ba0becd903",
+    "parentuuid": "92e1051a-c7cb-4ebc-8722-97e3e8f0ecb2",
+    "state": "Tamil Nadu",
+    "district": "KANCHEEPURAM",
+    "loctype": "TALUK"
+  },
+  "KANCHEEPURAM_UTHIRAMERUR": {
+    "locuuid": "6cdf4ab9-5c0a-469d-8d1a-b8416bd993a8",
+    "parentuuid": "92e1051a-c7cb-4ebc-8722-97e3e8f0ecb2",
+    "state": "Tamil Nadu",
+    "district": "KANCHEEPURAM",
+    "loctype": "TALUK"
+  },
+  "KANNIYAKUMARI": {
+    "locuuid": "db4bf4f5-58fd-483b-b441-e2dd9525b2b4",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "KANNIYAKUMARI",
+    "loctype": "DISTRICT"
+  },
+  "KANNIYAKUMARI_THIRUVATTAR": {
+    "locuuid": "90647e29-3d78-4bdd-8cf2-b75bba566167",
+    "parentuuid": "db4bf4f5-58fd-483b-b441-e2dd9525b2b4",
+    "state": "Tamil Nadu",
+    "district": "KANNIYAKUMARI",
+    "loctype": "TALUK"
+  },
+  "KANNIYAKUMARI_KILLIYUR": {
+    "locuuid": "95a16258-1fee-463b-8f10-4fc638072cc7",
+    "parentuuid": "db4bf4f5-58fd-483b-b441-e2dd9525b2b4",
+    "state": "Tamil Nadu",
+    "district": "KANNIYAKUMARI",
+    "loctype": "TALUK"
+  },
+  "KANNIYAKUMARI_THOVALAI": {
+    "locuuid": "e8e8fb5a-ebfe-4529-b97d-e76f554df48e",
+    "parentuuid": "db4bf4f5-58fd-483b-b441-e2dd9525b2b4",
+    "state": "Tamil Nadu",
+    "district": "KANNIYAKUMARI",
+    "loctype": "TALUK"
+  },
+  "KANNIYAKUMARI_AGASTHEESWARAM": {
+    "locuuid": "77c8473c-2341-41f7-987d-c863b5d3ea56",
+    "parentuuid": "db4bf4f5-58fd-483b-b441-e2dd9525b2b4",
+    "state": "Tamil Nadu",
+    "district": "KANNIYAKUMARI",
+    "loctype": "TALUK"
+  },
+  "KANNIYAKUMARI_KALKULAM": {
+    "locuuid": "f3ba4e19-272a-4b88-b6fd-ac38a754c9f7",
+    "parentuuid": "db4bf4f5-58fd-483b-b441-e2dd9525b2b4",
+    "state": "Tamil Nadu",
+    "district": "KANNIYAKUMARI",
+    "loctype": "TALUK"
+  },
+  "KANNIYAKUMARI_VILAVANCODE": {
+    "locuuid": "f204f39e-ac2e-4f1d-a40b-09aabdfa6f7d",
+    "parentuuid": "db4bf4f5-58fd-483b-b441-e2dd9525b2b4",
+    "state": "Tamil Nadu",
+    "district": "KANNIYAKUMARI",
+    "loctype": "TALUK"
+  },
+  "KALLAKURICHCHI": {
+    "locuuid": "8e5c976d-ba67-4e5c-8c58-79c67ebc6d60",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "KALLAKURICHCHI",
+    "loctype": "DISTRICT"
+  },
+  "KALLAKURICHCHI_SANKARAPURAM": {
+    "locuuid": "16ff28ca-5aa3-48a8-ac2e-21565a46df08",
+    "parentuuid": "8e5c976d-ba67-4e5c-8c58-79c67ebc6d60",
+    "state": "Tamil Nadu",
+    "district": "KALLAKURICHCHI",
+    "loctype": "TALUK"
+  },
+  "KALLAKURICHCHI_CHINNA SELAM": {
+    "locuuid": "8cf14809-2cd5-4778-8c23-4da5240ad91c",
+    "parentuuid": "8e5c976d-ba67-4e5c-8c58-79c67ebc6d60",
+    "state": "Tamil Nadu",
+    "district": "KALLAKURICHCHI",
+    "loctype": "TALUK"
+  },
+  "KALLAKURICHCHI_KALVARAYAN HILLS": {
+    "locuuid": "d3222ace-4820-4e50-a652-d65ed1aaa37f",
+    "parentuuid": "8e5c976d-ba67-4e5c-8c58-79c67ebc6d60",
+    "state": "Tamil Nadu",
+    "district": "KALLAKURICHCHI",
+    "loctype": "TALUK"
+  },
+  "KALLAKURICHCHI_TIRUKKOILUR": {
+    "locuuid": "f36e32ce-8d24-4949-9445-8ad41dce46d9",
+    "parentuuid": "8e5c976d-ba67-4e5c-8c58-79c67ebc6d60",
+    "state": "Tamil Nadu",
+    "district": "KALLAKURICHCHI",
+    "loctype": "TALUK"
+  },
+  "KALLAKURICHCHI_ULUNDURPET": {
+    "locuuid": "e005c295-4520-4e7d-b2d8-71b8909c478a",
+    "parentuuid": "8e5c976d-ba67-4e5c-8c58-79c67ebc6d60",
+    "state": "Tamil Nadu",
+    "district": "KALLAKURICHCHI",
+    "loctype": "TALUK"
+  },
+  "TIRUCHIRAPPALLI": {
+    "locuuid": "e317d594-dd8e-408f-96ea-c84c96b980a8",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "TIRUCHIRAPPALLI",
+    "loctype": "DISTRICT"
+  },
+  "TIRUCHIRAPPALLI_THIRUCHIRAPALLI-WEST": {
+    "locuuid": "78ace18a-eaac-4c7a-ad58-3959a9c1355f",
+    "parentuuid": "e317d594-dd8e-408f-96ea-c84c96b980a8",
+    "state": "Tamil Nadu",
+    "district": "TIRUCHIRAPPALLI",
+    "loctype": "TALUK"
+  },
+  "TIRUCHIRAPPALLI_THIRUVERUMBUR": {
+    "locuuid": "a2726a15-8f0d-4d8e-9b05-cf32d7896763",
+    "parentuuid": "e317d594-dd8e-408f-96ea-c84c96b980a8",
+    "state": "Tamil Nadu",
+    "district": "TIRUCHIRAPPALLI",
+    "loctype": "TALUK"
+  },
+  "TIRUCHIRAPPALLI_SRIRANGAM": {
+    "locuuid": "2f9a5893-7402-4a41-ac7f-f66e5b8190ae",
+    "parentuuid": "e317d594-dd8e-408f-96ea-c84c96b980a8",
+    "state": "Tamil Nadu",
+    "district": "TIRUCHIRAPPALLI",
+    "loctype": "TALUK"
+  },
+  "TIRUCHIRAPPALLI_LALGUDI": {
+    "locuuid": "e7df849e-1467-41fb-8cb9-c47e0d6f7acd",
+    "parentuuid": "e317d594-dd8e-408f-96ea-c84c96b980a8",
+    "state": "Tamil Nadu",
+    "district": "TIRUCHIRAPPALLI",
+    "loctype": "TALUK"
+  },
+  "TIRUCHIRAPPALLI_MANAPPARAI": {
+    "locuuid": "3eeaf2f2-5bc6-4a0b-a146-cb9417133de0",
+    "parentuuid": "e317d594-dd8e-408f-96ea-c84c96b980a8",
+    "state": "Tamil Nadu",
+    "district": "TIRUCHIRAPPALLI",
+    "loctype": "TALUK"
+  },
+  "TIRUCHIRAPPALLI_MANNACHANALLUR": {
+    "locuuid": "6197bb05-a945-4206-8323-d7e6339d7238",
+    "parentuuid": "e317d594-dd8e-408f-96ea-c84c96b980a8",
+    "state": "Tamil Nadu",
+    "district": "TIRUCHIRAPPALLI",
+    "loctype": "TALUK"
+  },
+  "TIRUCHIRAPPALLI_MARUNGAPURI": {
+    "locuuid": "2cd93acc-3d9c-4bb8-879f-6ab99c22a8b9",
+    "parentuuid": "e317d594-dd8e-408f-96ea-c84c96b980a8",
+    "state": "Tamil Nadu",
+    "district": "TIRUCHIRAPPALLI",
+    "loctype": "TALUK"
+  },
+  "TIRUCHIRAPPALLI_MUSIRI": {
+    "locuuid": "7abadb8b-ff58-4a11-b88c-4c7dc30f4d87",
+    "parentuuid": "e317d594-dd8e-408f-96ea-c84c96b980a8",
+    "state": "Tamil Nadu",
+    "district": "TIRUCHIRAPPALLI",
+    "loctype": "TALUK"
+  },
+  "TIRUCHIRAPPALLI_THIRUCHIRAPALLI-EAST": {
+    "locuuid": "8c44a46e-c459-4596-86f1-a0624836223a",
+    "parentuuid": "e317d594-dd8e-408f-96ea-c84c96b980a8",
+    "state": "Tamil Nadu",
+    "district": "TIRUCHIRAPPALLI",
+    "loctype": "TALUK"
+  },
+  "TIRUCHIRAPPALLI_THOTTIAM": {
+    "locuuid": "db5e6f12-4e76-4a38-94e9-0c15899b664f",
+    "parentuuid": "e317d594-dd8e-408f-96ea-c84c96b980a8",
+    "state": "Tamil Nadu",
+    "district": "TIRUCHIRAPPALLI",
+    "loctype": "TALUK"
+  },
+  "TIRUCHIRAPPALLI_THURAIYUR": {
+    "locuuid": "c4489c52-8388-4e9d-8a50-19e2d280e51a",
+    "parentuuid": "e317d594-dd8e-408f-96ea-c84c96b980a8",
+    "state": "Tamil Nadu",
+    "district": "TIRUCHIRAPPALLI",
+    "loctype": "TALUK"
+  },
+  "ARIYALUR": {
+    "locuuid": "06df62fc-f8dc-4961-b3a8-6f32f539910a",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "ARIYALUR",
+    "loctype": "DISTRICT"
+  },
+  "ARIYALUR_ANDIMADAM": {
+    "locuuid": "b680c511-f75d-4493-8dbc-996e03c1846a",
+    "parentuuid": "06df62fc-f8dc-4961-b3a8-6f32f539910a",
+    "state": "Tamil Nadu",
+    "district": "ARIYALUR",
+    "loctype": "TALUK"
+  },
+  "ARIYALUR_SENDURAI": {
+    "locuuid": "ff1fe4c0-6871-4604-b7f4-1f0be215204e",
+    "parentuuid": "06df62fc-f8dc-4961-b3a8-6f32f539910a",
+    "state": "Tamil Nadu",
+    "district": "ARIYALUR",
+    "loctype": "TALUK"
+  },
+  "ARIYALUR_UDAYARPALAYAM": {
+    "locuuid": "23fa0888-9458-4264-a489-85cfb879f948",
+    "parentuuid": "06df62fc-f8dc-4961-b3a8-6f32f539910a",
+    "state": "Tamil Nadu",
+    "district": "ARIYALUR",
+    "loctype": "TALUK"
+  },
+  "TIRUVALLUR": {
+    "locuuid": "2e628024-3969-42fc-bdbc-dc426c63176e",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "TIRUVALLUR",
+    "loctype": "DISTRICT"
+  },
+  "TIRUVALLUR_GUMMUDIPOONDI": {
+    "locuuid": "c0cba031-9efe-473a-ac63-3cb629a3f73f",
+    "parentuuid": "2e628024-3969-42fc-bdbc-dc426c63176e",
+    "state": "Tamil Nadu",
+    "district": "TIRUVALLUR",
+    "loctype": "TALUK"
+  },
+  "TIRUVALLUR_TIRUTTANI": {
+    "locuuid": "8781b357-9648-4acb-9370-695a9a89a97b",
+    "parentuuid": "2e628024-3969-42fc-bdbc-dc426c63176e",
+    "state": "Tamil Nadu",
+    "district": "TIRUVALLUR",
+    "loctype": "TALUK"
+  },
+  "TIRUVALLUR_PONNERI": {
+    "locuuid": "5cf8baf5-8f46-4edf-8b57-11ed93e4104e",
+    "parentuuid": "2e628024-3969-42fc-bdbc-dc426c63176e",
+    "state": "Tamil Nadu",
+    "district": "TIRUVALLUR",
+    "loctype": "TALUK"
+  },
+  "TIRUVALLUR_AVADI": {
+    "locuuid": "9ed11436-b21e-4a2c-83d8-2ad1ec210b1f",
+    "parentuuid": "2e628024-3969-42fc-bdbc-dc426c63176e",
+    "state": "Tamil Nadu",
+    "district": "TIRUVALLUR",
+    "loctype": "TALUK"
+  },
+  "TIRUVALLUR_PALLIPATTU": {
+    "locuuid": "141d1a8a-83c1-4558-89ab-9f98021cb389",
+    "parentuuid": "2e628024-3969-42fc-bdbc-dc426c63176e",
+    "state": "Tamil Nadu",
+    "district": "TIRUVALLUR",
+    "loctype": "TALUK"
+  },
+  "TIRUVALLUR_POONAMALLEE": {
+    "locuuid": "24178fcf-b5cb-457b-b072-3728d645ea59",
+    "parentuuid": "2e628024-3969-42fc-bdbc-dc426c63176e",
+    "state": "Tamil Nadu",
+    "district": "TIRUVALLUR",
+    "loctype": "TALUK"
+  },
+  "TIRUVALLUR_RK PETTAI": {
+    "locuuid": "767aaa09-1a93-45ab-90ab-3b6813aedf36",
+    "parentuuid": "2e628024-3969-42fc-bdbc-dc426c63176e",
+    "state": "Tamil Nadu",
+    "district": "TIRUVALLUR",
+    "loctype": "TALUK"
+  },
+  "TIRUVALLUR_UTHUKKOTTAI": {
+    "locuuid": "770fde53-4289-4b11-b34d-6593fe7547b1",
+    "parentuuid": "2e628024-3969-42fc-bdbc-dc426c63176e",
+    "state": "Tamil Nadu",
+    "district": "TIRUVALLUR",
+    "loctype": "TALUK"
+  },
+  "CHENNAI": {
+    "locuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "DISTRICT"
+  },
+  "CHENNAI_PERAMBUR": {
+    "locuuid": "c7cd3d0d-8d43-48ab-bfae-2f1b2afce193",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_GUINDY": {
+    "locuuid": "60c6f6fb-ffd1-4060-bd4c-ccd18441152d",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_AMBATTUR": {
+    "locuuid": "4a76ae0c-7a93-45f0-a635-9602ca592089",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_VELACHERI": {
+    "locuuid": "143e9fda-e1e5-4102-989b-d4ff81e1f7af",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_MADHAVARAM": {
+    "locuuid": "079089b2-a9d5-4187-8315-23410121bb04",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_PURASAIVAKKAM": {
+    "locuuid": "49b8fd95-2bdb-4083-9f78-b7c797b38afb",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_THIRUVOTTIYUR": {
+    "locuuid": "39578a17-8ade-436e-9d56-89399c6f99bb",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_EGMORE": {
+    "locuuid": "ff60790a-dbc1-4c1c-902f-83d5ed4b38b1",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_TONDIARPET": {
+    "locuuid": "b41b3f43-e131-4885-ba82-08d3dca4e57e",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_MAMBALAM": {
+    "locuuid": "deb7d99e-fcca-4098-b62b-7960cac23707",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_MYLAPORE": {
+    "locuuid": "4f8441f9-b305-4ac1-ac8c-67834b46f1eb",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_ALANDUR": {
+    "locuuid": "308a62a0-1a3b-456d-bf45-acd775acb4e8",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_AMINJIKARAI": {
+    "locuuid": "a3e75cae-d9a0-4f25-b0ae-2725ed04dd41",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_AYANAVARAM": {
+    "locuuid": "aa38d577-4c37-4ed1-b147-5b0523d02d93",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_MADURAVOYAL": {
+    "locuuid": "c5f52512-ab02-4efe-8852-a4157c25d1d9",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "CHENNAI_SHOLINGANALLUR": {
+    "locuuid": "de50cbe0-3c9b-4fbd-bff0-89b95266e72c",
+    "parentuuid": "8801b0c2-0a9b-4189-875a-de0be55f3c52",
+    "state": "Tamil Nadu",
+    "district": "CHENNAI",
+    "loctype": "TALUK"
+  },
+  "COIMBATORE": {
+    "locuuid": "1ca98909-82ca-4f31-87c3-6d04e0d5c53b",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "COIMBATORE",
+    "loctype": "DISTRICT"
+  },
+  "COIMBATORE_ANNUR": {
+    "locuuid": "99c1cac4-c338-49cc-9d35-c21c1ba1c46c",
+    "parentuuid": "1ca98909-82ca-4f31-87c3-6d04e0d5c53b",
+    "state": "Tamil Nadu",
+    "district": "COIMBATORE",
+    "loctype": "TALUK"
+  },
+  "COIMBATORE_COIMBATORE NORTH": {
+    "locuuid": "2b005ba5-5c93-4924-81a3-f4fb1339737f",
+    "parentuuid": "1ca98909-82ca-4f31-87c3-6d04e0d5c53b",
+    "state": "Tamil Nadu",
+    "district": "COIMBATORE",
+    "loctype": "TALUK"
+  },
+  "COIMBATORE_ANAMALAI": {
+    "locuuid": "a338b696-76b3-4523-baea-538f67b41806",
+    "parentuuid": "1ca98909-82ca-4f31-87c3-6d04e0d5c53b",
+    "state": "Tamil Nadu",
+    "district": "COIMBATORE",
+    "loctype": "TALUK"
+  },
+  "COIMBATORE_COIMBATORE SOUTH": {
+    "locuuid": "e768af7d-a161-4f74-a052-a99b8789cb74",
+    "parentuuid": "1ca98909-82ca-4f31-87c3-6d04e0d5c53b",
+    "state": "Tamil Nadu",
+    "district": "COIMBATORE",
+    "loctype": "TALUK"
+  },
+  "COIMBATORE_KINATHUKADAVU": {
+    "locuuid": "2080d248-9b28-4428-b965-24042133fb99",
+    "parentuuid": "1ca98909-82ca-4f31-87c3-6d04e0d5c53b",
+    "state": "Tamil Nadu",
+    "district": "COIMBATORE",
+    "loctype": "TALUK"
+  },
+  "COIMBATORE_MADUKARAI": {
+    "locuuid": "629db4a5-e8ff-450c-aa35-22c52c28e326",
+    "parentuuid": "1ca98909-82ca-4f31-87c3-6d04e0d5c53b",
+    "state": "Tamil Nadu",
+    "district": "COIMBATORE",
+    "loctype": "TALUK"
+  },
+  "COIMBATORE_METTUPALAYAM": {
+    "locuuid": "6c9ff4be-49ed-4f54-b28d-1d662c9a50f4",
+    "parentuuid": "1ca98909-82ca-4f31-87c3-6d04e0d5c53b",
+    "state": "Tamil Nadu",
+    "district": "COIMBATORE",
+    "loctype": "TALUK"
+  },
+  "COIMBATORE_PERUR": {
+    "locuuid": "eef0b73c-577e-4531-b944-80da00737631",
+    "parentuuid": "1ca98909-82ca-4f31-87c3-6d04e0d5c53b",
+    "state": "Tamil Nadu",
+    "district": "COIMBATORE",
+    "loctype": "TALUK"
+  },
+  "COIMBATORE_POLLACHI": {
+    "locuuid": "920c100e-a6c3-4c54-811b-2729fc4dcb52",
+    "parentuuid": "1ca98909-82ca-4f31-87c3-6d04e0d5c53b",
+    "state": "Tamil Nadu",
+    "district": "COIMBATORE",
+    "loctype": "TALUK"
+  },
+  "COIMBATORE_SULUR": {
+    "locuuid": "e46c2f4c-0ba5-41ef-994e-875f0ef9234d",
+    "parentuuid": "1ca98909-82ca-4f31-87c3-6d04e0d5c53b",
+    "state": "Tamil Nadu",
+    "district": "COIMBATORE",
+    "loctype": "TALUK"
+  },
+  "COIMBATORE_VALPARAI": {
+    "locuuid": "42af0745-19cd-4417-9495-31a2ac94f94c",
+    "parentuuid": "1ca98909-82ca-4f31-87c3-6d04e0d5c53b",
+    "state": "Tamil Nadu",
+    "district": "COIMBATORE",
+    "loctype": "TALUK"
+  },
+  "CUDDALORE": {
+    "locuuid": "e4ee317d-bf23-465a-8d1f-a1b6640d82db",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "CUDDALORE",
+    "loctype": "DISTRICT"
+  },
+  "CUDDALORE_VRIDHACHALAM": {
+    "locuuid": "8e78902a-52d8-42ba-a49b-aee014f3a9bb",
+    "parentuuid": "e4ee317d-bf23-465a-8d1f-a1b6640d82db",
+    "state": "Tamil Nadu",
+    "district": "CUDDALORE",
+    "loctype": "TALUK"
+  },
+  "CUDDALORE_TITAGUDI": {
+    "locuuid": "154097df-d404-474e-bb49-b153c1973404",
+    "parentuuid": "e4ee317d-bf23-465a-8d1f-a1b6640d82db",
+    "state": "Tamil Nadu",
+    "district": "CUDDALORE",
+    "loctype": "TALUK"
+  },
+  "CUDDALORE_CHIDAMBARAM": {
+    "locuuid": "9f8454e7-ea53-45b2-a04a-0bb5e542a26b",
+    "parentuuid": "e4ee317d-bf23-465a-8d1f-a1b6640d82db",
+    "state": "Tamil Nadu",
+    "district": "CUDDALORE",
+    "loctype": "TALUK"
+  },
+  "CUDDALORE_BHUVANAGIRI": {
+    "locuuid": "010ac9ed-610d-4ddf-a258-ee8e9068d240",
+    "parentuuid": "e4ee317d-bf23-465a-8d1f-a1b6640d82db",
+    "state": "Tamil Nadu",
+    "district": "CUDDALORE",
+    "loctype": "TALUK"
+  },
+  "CUDDALORE_KURINJIPADI": {
+    "locuuid": "42282fd8-173e-4b95-8ee7-4980b16e97c3",
+    "parentuuid": "e4ee317d-bf23-465a-8d1f-a1b6640d82db",
+    "state": "Tamil Nadu",
+    "district": "CUDDALORE",
+    "loctype": "TALUK"
+  },
+  "CUDDALORE_PANRUTTI": {
+    "locuuid": "6903ea71-00ec-4e9f-9785-7a78e281e387",
+    "parentuuid": "e4ee317d-bf23-465a-8d1f-a1b6640d82db",
+    "state": "Tamil Nadu",
+    "district": "CUDDALORE",
+    "loctype": "TALUK"
+  },
+  "CUDDALORE_KATTUMANNARKOIL": {
+    "locuuid": "58adeb5a-f1b3-4640-8200-539cbe9b9cdd",
+    "parentuuid": "e4ee317d-bf23-465a-8d1f-a1b6640d82db",
+    "state": "Tamil Nadu",
+    "district": "CUDDALORE",
+    "loctype": "TALUK"
+  },
+  "CUDDALORE_SRIMUSHNAM": {
+    "locuuid": "86ff457d-4b07-4565-9bda-3abfa059801c",
+    "parentuuid": "e4ee317d-bf23-465a-8d1f-a1b6640d82db",
+    "state": "Tamil Nadu",
+    "district": "CUDDALORE",
+    "loctype": "TALUK"
+  },
+  "CUDDALORE_VEPPUR": {
+    "locuuid": "226d5531-c146-4ad7-9a00-8d130ce753e0",
+    "parentuuid": "e4ee317d-bf23-465a-8d1f-a1b6640d82db",
+    "state": "Tamil Nadu",
+    "district": "CUDDALORE",
+    "loctype": "TALUK"
+  },
+  "DHARMAPURI": {
+    "locuuid": "33074a09-7325-46bf-80c6-6d0df13f1d50",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "DHARMAPURI",
+    "loctype": "DISTRICT"
+  },
+  "DHARMAPURI_PAPPIREDDIPATTI": {
+    "locuuid": "93003e59-e62e-43eb-bd50-9be41f7b00e3",
+    "parentuuid": "33074a09-7325-46bf-80c6-6d0df13f1d50",
+    "state": "Tamil Nadu",
+    "district": "DHARMAPURI",
+    "loctype": "TALUK"
+  },
+  "DHARMAPURI_KARIMANGALAM": {
+    "locuuid": "c980dd6f-3787-4d8b-845a-e6f5433e1e29",
+    "parentuuid": "33074a09-7325-46bf-80c6-6d0df13f1d50",
+    "state": "Tamil Nadu",
+    "district": "DHARMAPURI",
+    "loctype": "TALUK"
+  },
+  "DHARMAPURI_HARUR": {
+    "locuuid": "839e6436-fb0b-457a-911e-c96415bb3119",
+    "parentuuid": "33074a09-7325-46bf-80c6-6d0df13f1d50",
+    "state": "Tamil Nadu",
+    "district": "DHARMAPURI",
+    "loctype": "TALUK"
+  },
+  "DHARMAPURI_PENNAGARAM": {
+    "locuuid": "e0d2860c-0ff1-43d5-aa34-baa0e3085bbf",
+    "parentuuid": "33074a09-7325-46bf-80c6-6d0df13f1d50",
+    "state": "Tamil Nadu",
+    "district": "DHARMAPURI",
+    "loctype": "TALUK"
+  },
+  "DHARMAPURI_PALACODE": {
+    "locuuid": "abad627a-ed97-41bb-9460-bac838dd0849",
+    "parentuuid": "33074a09-7325-46bf-80c6-6d0df13f1d50",
+    "state": "Tamil Nadu",
+    "district": "DHARMAPURI",
+    "loctype": "TALUK"
+  },
+  "DHARMAPURI_NALLAMPALLI": {
+    "locuuid": "77adf10d-1979-4103-96e1-8755275eb667",
+    "parentuuid": "33074a09-7325-46bf-80c6-6d0df13f1d50",
+    "state": "Tamil Nadu",
+    "district": "DHARMAPURI",
+    "loctype": "TALUK"
+  },
+  "ERODE": {
+    "locuuid": "22b3f04d-0cf4-4d0d-9b4d-44525687a00a",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "ERODE",
+    "loctype": "DISTRICT"
+  },
+  "ERODE_SATHYAMANGALAM": {
+    "locuuid": "c3681273-6adf-4e4f-a601-9a5b1e17bad8",
+    "parentuuid": "22b3f04d-0cf4-4d0d-9b4d-44525687a00a",
+    "state": "Tamil Nadu",
+    "district": "ERODE",
+    "loctype": "TALUK"
+  },
+  "ERODE_MODAKURICHI": {
+    "locuuid": "59a671fc-3d78-4f62-91a9-2ab64ec4c41c",
+    "parentuuid": "22b3f04d-0cf4-4d0d-9b4d-44525687a00a",
+    "state": "Tamil Nadu",
+    "district": "ERODE",
+    "loctype": "TALUK"
+  },
+  "ERODE_NAMBIYUR": {
+    "locuuid": "8beb2b85-448a-450b-866d-9b5c8684cf29",
+    "parentuuid": "22b3f04d-0cf4-4d0d-9b4d-44525687a00a",
+    "state": "Tamil Nadu",
+    "district": "ERODE",
+    "loctype": "TALUK"
+  },
+  "ERODE_BHAVANI": {
+    "locuuid": "bf9e7551-a161-40b0-ba59-8e179313927a",
+    "parentuuid": "22b3f04d-0cf4-4d0d-9b4d-44525687a00a",
+    "state": "Tamil Nadu",
+    "district": "ERODE",
+    "loctype": "TALUK"
+  },
+  "ERODE_KODUMUDI": {
+    "locuuid": "55b61362-2a37-498f-92cd-dc29cc6ea466",
+    "parentuuid": "22b3f04d-0cf4-4d0d-9b4d-44525687a00a",
+    "state": "Tamil Nadu",
+    "district": "ERODE",
+    "loctype": "TALUK"
+  },
+  "ERODE_THALAVADI": {
+    "locuuid": "fd215d79-f679-4c7f-a1d2-20df56433a1a",
+    "parentuuid": "22b3f04d-0cf4-4d0d-9b4d-44525687a00a",
+    "state": "Tamil Nadu",
+    "district": "ERODE",
+    "loctype": "TALUK"
+  },
+  "ERODE_ANTHIYUR": {
+    "locuuid": "5cb44039-da84-4421-8588-1f73e77db9fa",
+    "parentuuid": "22b3f04d-0cf4-4d0d-9b4d-44525687a00a",
+    "state": "Tamil Nadu",
+    "district": "ERODE",
+    "loctype": "TALUK"
+  },
+  "ERODE_GOBICHETTIPALAYAM": {
+    "locuuid": "9b33f0eb-d72e-44b2-a846-32be12fe329c",
+    "parentuuid": "22b3f04d-0cf4-4d0d-9b4d-44525687a00a",
+    "state": "Tamil Nadu",
+    "district": "ERODE",
+    "loctype": "TALUK"
+  },
+  "ERODE_PERUNDURAI": {
+    "locuuid": "8305ece9-7abc-41ef-9188-c39ad8f2b23a",
+    "parentuuid": "22b3f04d-0cf4-4d0d-9b4d-44525687a00a",
+    "state": "Tamil Nadu",
+    "district": "ERODE",
+    "loctype": "TALUK"
+  },
+  "MADURAI": {
+    "locuuid": "b9295424-8d20-4310-8b66-a0057e25d40d",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "MADURAI",
+    "loctype": "DISTRICT"
+  },
+  "MADURAI_PERAIYUR": {
+    "locuuid": "a12e1dd5-2daa-4460-8faa-30454c2f581c",
+    "parentuuid": "b9295424-8d20-4310-8b66-a0057e25d40d",
+    "state": "Tamil Nadu",
+    "district": "MADURAI",
+    "loctype": "TALUK"
+  },
+  "MADURAI_TIRUMANGALAM": {
+    "locuuid": "8c10ce97-08ab-4d86-b5d8-620f0b59b4d4",
+    "parentuuid": "b9295424-8d20-4310-8b66-a0057e25d40d",
+    "state": "Tamil Nadu",
+    "district": "MADURAI",
+    "loctype": "TALUK"
+  },
+  "MADURAI_THIRUPPARANKUNDRAM": {
+    "locuuid": "2ae66b8e-f83c-4a54-a3b7-7b737595d5ba",
+    "parentuuid": "b9295424-8d20-4310-8b66-a0057e25d40d",
+    "state": "Tamil Nadu",
+    "district": "MADURAI",
+    "loctype": "TALUK"
+  },
+  "MADURAI_VADIPATTI": {
+    "locuuid": "b9ffbcea-233c-4cad-9156-008ab4232c13",
+    "parentuuid": "b9295424-8d20-4310-8b66-a0057e25d40d",
+    "state": "Tamil Nadu",
+    "district": "MADURAI",
+    "loctype": "TALUK"
+  },
+  "MADURAI_USILAMPATTI": {
+    "locuuid": "c5bc724c-015b-4094-b5af-699c0fdd91e0",
+    "parentuuid": "b9295424-8d20-4310-8b66-a0057e25d40d",
+    "state": "Tamil Nadu",
+    "district": "MADURAI",
+    "loctype": "TALUK"
+  },
+  "MADURAI_MADURAI NORTH": {
+    "locuuid": "04fdb81a-e73b-486f-9145-432ae93cc248",
+    "parentuuid": "b9295424-8d20-4310-8b66-a0057e25d40d",
+    "state": "Tamil Nadu",
+    "district": "MADURAI",
+    "loctype": "TALUK"
+  },
+  "MADURAI_KALLIKUDI": {
+    "locuuid": "13441781-43eb-4404-a884-bc1afd3f185c",
+    "parentuuid": "b9295424-8d20-4310-8b66-a0057e25d40d",
+    "state": "Tamil Nadu",
+    "district": "MADURAI",
+    "loctype": "TALUK"
+  },
+  "MADURAI_MADURAI EAST": {
+    "locuuid": "2529aefd-f5d7-42da-b0b4-4968d90ffd75",
+    "parentuuid": "b9295424-8d20-4310-8b66-a0057e25d40d",
+    "state": "Tamil Nadu",
+    "district": "MADURAI",
+    "loctype": "TALUK"
+  },
+  "MADURAI_MELUR": {
+    "locuuid": "d3ffc7f5-b9ee-4198-be0d-b8775fb0c036",
+    "parentuuid": "b9295424-8d20-4310-8b66-a0057e25d40d",
+    "state": "Tamil Nadu",
+    "district": "MADURAI",
+    "loctype": "TALUK"
+  },
+  "MADURAI_MADURAI SOUTH": {
+    "locuuid": "e2e46a11-e4ca-46d4-b60c-dac8b97ee003",
+    "parentuuid": "b9295424-8d20-4310-8b66-a0057e25d40d",
+    "state": "Tamil Nadu",
+    "district": "MADURAI",
+    "loctype": "TALUK"
+  },
+  "MADURAI_MADURAI WEST": {
+    "locuuid": "0c4455be-9aaa-4134-9ae1-0cc9f9d1b826",
+    "parentuuid": "b9295424-8d20-4310-8b66-a0057e25d40d",
+    "state": "Tamil Nadu",
+    "district": "MADURAI",
+    "loctype": "TALUK"
+  },
+  "PUDUKKOTTAI": {
+    "locuuid": "b0ffa1ac-592f-47ff-8fed-c2a419579087",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "PUDUKKOTTAI",
+    "loctype": "DISTRICT"
+  },
+  "PUDUKKOTTAI_MANAMELKUDI": {
+    "locuuid": "6dbf16a3-9e43-4d19-81c0-401cc01ed3c5",
+    "parentuuid": "b0ffa1ac-592f-47ff-8fed-c2a419579087",
+    "state": "Tamil Nadu",
+    "district": "PUDUKKOTTAI",
+    "loctype": "TALUK"
+  },
+  "PUDUKKOTTAI_THIRUMAYAM": {
+    "locuuid": "82f3be93-0d15-4b27-bc35-925012f29c51",
+    "parentuuid": "b0ffa1ac-592f-47ff-8fed-c2a419579087",
+    "state": "Tamil Nadu",
+    "district": "PUDUKKOTTAI",
+    "loctype": "TALUK"
+  },
+  "PUDUKKOTTAI_ALANGUDY": {
+    "locuuid": "14b16c3a-bd8e-4f9c-a3f0-9dfe8ab7f571",
+    "parentuuid": "b0ffa1ac-592f-47ff-8fed-c2a419579087",
+    "state": "Tamil Nadu",
+    "district": "PUDUKKOTTAI",
+    "loctype": "TALUK"
+  },
+  "PUDUKKOTTAI_KARAMBAKUDI": {
+    "locuuid": "d106a308-74aa-42b7-a8dd-ec17f14b720e",
+    "parentuuid": "b0ffa1ac-592f-47ff-8fed-c2a419579087",
+    "state": "Tamil Nadu",
+    "district": "PUDUKKOTTAI",
+    "loctype": "TALUK"
+  },
+  "PUDUKKOTTAI_GANDARVAKOTTAI": {
+    "locuuid": "f30171e7-af84-4348-ad00-7a1807dbbd03",
+    "parentuuid": "b0ffa1ac-592f-47ff-8fed-c2a419579087",
+    "state": "Tamil Nadu",
+    "district": "PUDUKKOTTAI",
+    "loctype": "TALUK"
+  },
+  "PUDUKKOTTAI_ILUPPUR": {
+    "locuuid": "ca940f10-d0a3-4d29-96f9-a80b440aa9f0",
+    "parentuuid": "b0ffa1ac-592f-47ff-8fed-c2a419579087",
+    "state": "Tamil Nadu",
+    "district": "PUDUKKOTTAI",
+    "loctype": "TALUK"
+  },
+  "PUDUKKOTTAI_VIRALIMALAI": {
+    "locuuid": "a42153ed-5ef2-4194-a631-99de5080939a",
+    "parentuuid": "b0ffa1ac-592f-47ff-8fed-c2a419579087",
+    "state": "Tamil Nadu",
+    "district": "PUDUKKOTTAI",
+    "loctype": "TALUK"
+  },
+  "PUDUKKOTTAI_KULATHUR": {
+    "locuuid": "c1c9a0b2-6fa9-4a96-8135-78ecf6b79193",
+    "parentuuid": "b0ffa1ac-592f-47ff-8fed-c2a419579087",
+    "state": "Tamil Nadu",
+    "district": "PUDUKKOTTAI",
+    "loctype": "TALUK"
+  },
+  "PUDUKKOTTAI_ARANTANGI": {
+    "locuuid": "4504b858-5cee-4476-b2ff-eb4e4c653d5a",
+    "parentuuid": "b0ffa1ac-592f-47ff-8fed-c2a419579087",
+    "state": "Tamil Nadu",
+    "district": "PUDUKKOTTAI",
+    "loctype": "TALUK"
+  },
+  "PUDUKKOTTAI_AVADAIYARKOVIL": {
+    "locuuid": "6149bfc7-7f2b-4432-9264-1b11129cf6f5",
+    "parentuuid": "b0ffa1ac-592f-47ff-8fed-c2a419579087",
+    "state": "Tamil Nadu",
+    "district": "PUDUKKOTTAI",
+    "loctype": "TALUK"
+  },
+  "PUDUKKOTTAI_PONNAMARAVATHI": {
+    "locuuid": "10a6904b-f37e-454a-bb42-177805eb86f9",
+    "parentuuid": "b0ffa1ac-592f-47ff-8fed-c2a419579087",
+    "state": "Tamil Nadu",
+    "district": "PUDUKKOTTAI",
+    "loctype": "TALUK"
+  },
+  "RAMANATHAPURAM": {
+    "locuuid": "2d3f1d98-be3f-4af4-a8c2-42be3f93892e",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "RAMANATHAPURAM",
+    "loctype": "DISTRICT"
+  },
+  "RAMANATHAPURAM_KAMUTHI": {
+    "locuuid": "103d1dac-c39b-4300-840e-9e265c9472c3",
+    "parentuuid": "2d3f1d98-be3f-4af4-a8c2-42be3f93892e",
+    "state": "Tamil Nadu",
+    "district": "RAMANATHAPURAM",
+    "loctype": "TALUK"
+  },
+  "RAMANATHAPURAM_MUDUKULATHUR": {
+    "locuuid": "5de066f8-2d18-4008-9284-00e28e552d5d",
+    "parentuuid": "2d3f1d98-be3f-4af4-a8c2-42be3f93892e",
+    "state": "Tamil Nadu",
+    "district": "RAMANATHAPURAM",
+    "loctype": "TALUK"
+  },
+  "RAMANATHAPURAM_THIRUVADANI": {
+    "locuuid": "b127d33d-e7cf-4570-8229-8ab33ac155ca",
+    "parentuuid": "2d3f1d98-be3f-4af4-a8c2-42be3f93892e",
+    "state": "Tamil Nadu",
+    "district": "RAMANATHAPURAM",
+    "loctype": "TALUK"
+  },
+  "RAMANATHAPURAM_KADALADI": {
+    "locuuid": "c16fed7c-19ca-4e79-872f-384f0d1425fa",
+    "parentuuid": "2d3f1d98-be3f-4af4-a8c2-42be3f93892e",
+    "state": "Tamil Nadu",
+    "district": "RAMANATHAPURAM",
+    "loctype": "TALUK"
+  },
+  "RAMANATHAPURAM_PARAMAKUDI": {
+    "locuuid": "81f34e82-a882-445e-b599-3056cd88bf2f",
+    "parentuuid": "2d3f1d98-be3f-4af4-a8c2-42be3f93892e",
+    "state": "Tamil Nadu",
+    "district": "RAMANATHAPURAM",
+    "loctype": "TALUK"
+  },
+  "RAMANATHAPURAM_RAMESWARAM": {
+    "locuuid": "e4accdad-5bf5-4c03-85e1-316ec0275e55",
+    "parentuuid": "2d3f1d98-be3f-4af4-a8c2-42be3f93892e",
+    "state": "Tamil Nadu",
+    "district": "RAMANATHAPURAM",
+    "loctype": "TALUK"
+  },
+  "RAMANATHAPURAM_KEELAKARAI": {
+    "locuuid": "9720ae49-4a77-4c30-a3a1-dcb526091095",
+    "parentuuid": "2d3f1d98-be3f-4af4-a8c2-42be3f93892e",
+    "state": "Tamil Nadu",
+    "district": "RAMANATHAPURAM",
+    "loctype": "TALUK"
+  },
+  "RAMANATHAPURAM_RSMANGALAM": {
+    "locuuid": "ad4ca789-f628-4525-b9d0-028c153c8717",
+    "parentuuid": "2d3f1d98-be3f-4af4-a8c2-42be3f93892e",
+    "state": "Tamil Nadu",
+    "district": "RAMANATHAPURAM",
+    "loctype": "TALUK"
+  },
+  "SALEM": {
+    "locuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "DISTRICT"
+  },
+  "SALEM_VALAPADY": {
+    "locuuid": "ec3c27c8-aa84-4155-8744-de41cbf64654",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SALEM_ATTUR": {
+    "locuuid": "6a0fa174-e127-4950-b7fd-9373c9ab5fff",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SALEM_KADAYAMPATTI": {
+    "locuuid": "e2eb8225-8510-4886-9e61-d62a5e5955fa",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SALEM_SALEM SOUTH": {
+    "locuuid": "905bcd9c-3f90-4a8f-bbb2-96de60425d5e",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SALEM_EDAPPADY": {
+    "locuuid": "91762e95-ba66-4a7f-8b1f-dc3a1ad5b13a",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SALEM_GANGAVALLI": {
+    "locuuid": "d6194326-19ed-4029-a20f-d0e37f34bddd",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SALEM_METTUR": {
+    "locuuid": "ba7ddd34-0030-4bbd-bed3-1f4ce950ad01",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SALEM_OMALUR": {
+    "locuuid": "45758238-aea3-41bb-8ecf-aad7ccf3e7a2",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SALEM_PEDDANAYAKKANPALAYAM": {
+    "locuuid": "5b446bab-77cb-4b76-ae4c-ace94253649e",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SALEM_SALEM WEST": {
+    "locuuid": "6bd7f000-3408-4cbf-8f44-f2169671dcd4",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SALEM_SANKARI": {
+    "locuuid": "b3e879b9-a407-489b-b2e7-7d88633ed608",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SALEM_THALAIVASAL": {
+    "locuuid": "cf55007e-ec53-4228-b63c-cc45cfa2a92b",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SALEM_YERCAUD": {
+    "locuuid": "f1298e82-4190-47d0-935c-69fab9ef61ff",
+    "parentuuid": "244aaccb-c2e9-4191-8129-802b7152f1bf",
+    "state": "Tamil Nadu",
+    "district": "SALEM",
+    "loctype": "TALUK"
+  },
+  "SIVAGANGAI": {
+    "locuuid": "281b90ca-c47c-40f8-8adc-a80c5a4d4a8d",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "SIVAGANGAI",
+    "loctype": "DISTRICT"
+  },
+  "SIVAGANGAI_THIRUPATTUR": {
+    "locuuid": "15940ab3-197f-4b86-a74d-2aa537d54633",
+    "parentuuid": "281b90ca-c47c-40f8-8adc-a80c5a4d4a8d",
+    "state": "Tamil Nadu",
+    "district": "SIVAGANGAI",
+    "loctype": "TALUK"
+  },
+  "SIVAGANGAI_ILAYANKUDI": {
+    "locuuid": "3dad25d0-3879-4dea-ae7e-2ec2b77216d5",
+    "parentuuid": "281b90ca-c47c-40f8-8adc-a80c5a4d4a8d",
+    "state": "Tamil Nadu",
+    "district": "SIVAGANGAI",
+    "loctype": "TALUK"
+  },
+  "SIVAGANGAI_MANAMADURAI": {
+    "locuuid": "6e90cca6-332b-48fc-acf3-2a788ff49b40",
+    "parentuuid": "281b90ca-c47c-40f8-8adc-a80c5a4d4a8d",
+    "state": "Tamil Nadu",
+    "district": "SIVAGANGAI",
+    "loctype": "TALUK"
+  },
+  "SIVAGANGAI_DEVAKOTTAI": {
+    "locuuid": "3749df2e-040a-45c2-b7b8-da68dca58ddf",
+    "parentuuid": "281b90ca-c47c-40f8-8adc-a80c5a4d4a8d",
+    "state": "Tamil Nadu",
+    "district": "SIVAGANGAI",
+    "loctype": "TALUK"
+  },
+  "SIVAGANGAI_KALAIYARKOVIL": {
+    "locuuid": "bb5bbf3a-4cc0-462f-b879-b91ca2696381",
+    "parentuuid": "281b90ca-c47c-40f8-8adc-a80c5a4d4a8d",
+    "state": "Tamil Nadu",
+    "district": "SIVAGANGAI",
+    "loctype": "TALUK"
+  },
+  "SIVAGANGAI_KARAIKUDI": {
+    "locuuid": "9c336f4d-7cf5-4194-a922-8c34afe85543",
+    "parentuuid": "281b90ca-c47c-40f8-8adc-a80c5a4d4a8d",
+    "state": "Tamil Nadu",
+    "district": "SIVAGANGAI",
+    "loctype": "TALUK"
+  },
+  "SIVAGANGAI_SINGAMPUNARI": {
+    "locuuid": "b839d576-1f6a-4314-a7e7-ccf805875410",
+    "parentuuid": "281b90ca-c47c-40f8-8adc-a80c5a4d4a8d",
+    "state": "Tamil Nadu",
+    "district": "SIVAGANGAI",
+    "loctype": "TALUK"
+  },
+  "SIVAGANGAI_THIRUPPUVANAM": {
+    "locuuid": "f789245e-81d7-41d3-aa7c-3cc1061aca0b",
+    "parentuuid": "281b90ca-c47c-40f8-8adc-a80c5a4d4a8d",
+    "state": "Tamil Nadu",
+    "district": "SIVAGANGAI",
+    "loctype": "TALUK"
+  },
+  "THANJAVUR": {
+    "locuuid": "c72ed640-bd58-400d-a30e-6bddc3b05d35",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "THANJAVUR",
+    "loctype": "DISTRICT"
+  },
+  "THANJAVUR_ORATHANADU": {
+    "locuuid": "b508c7eb-e457-4154-b11f-8e0083e6bcda",
+    "parentuuid": "c72ed640-bd58-400d-a30e-6bddc3b05d35",
+    "state": "Tamil Nadu",
+    "district": "THANJAVUR",
+    "loctype": "TALUK"
+  },
+  "THANJAVUR_THIRUVAIYARU": {
+    "locuuid": "79c5299d-21bc-4b8d-97f8-6084d74dc1f8",
+    "parentuuid": "c72ed640-bd58-400d-a30e-6bddc3b05d35",
+    "state": "Tamil Nadu",
+    "district": "THANJAVUR",
+    "loctype": "TALUK"
+  },
+  "THANJAVUR_KUMBAKONAM": {
+    "locuuid": "30ee7197-bdd9-4b53-8303-5f6f460bb99b",
+    "parentuuid": "c72ed640-bd58-400d-a30e-6bddc3b05d35",
+    "state": "Tamil Nadu",
+    "district": "THANJAVUR",
+    "loctype": "TALUK"
+  },
+  "THANJAVUR_PERAVURANI": {
+    "locuuid": "048ec8db-4c06-423e-9810-fae7ef1aa20c",
+    "parentuuid": "c72ed640-bd58-400d-a30e-6bddc3b05d35",
+    "state": "Tamil Nadu",
+    "district": "THANJAVUR",
+    "loctype": "TALUK"
+  },
+  "THANJAVUR_BUDALUR": {
+    "locuuid": "94ddd9fd-4387-470f-a80a-10824c57c4a3",
+    "parentuuid": "c72ed640-bd58-400d-a30e-6bddc3b05d35",
+    "state": "Tamil Nadu",
+    "district": "THANJAVUR",
+    "loctype": "TALUK"
+  },
+  "THANJAVUR_PAPANASAM": {
+    "locuuid": "0460c882-21aa-48a6-b81b-03429a522d47",
+    "parentuuid": "c72ed640-bd58-400d-a30e-6bddc3b05d35",
+    "state": "Tamil Nadu",
+    "district": "THANJAVUR",
+    "loctype": "TALUK"
+  },
+  "THANJAVUR_PATTUKKOTTAI": {
+    "locuuid": "659d5e81-ec4d-42d4-a119-070add60affd",
+    "parentuuid": "c72ed640-bd58-400d-a30e-6bddc3b05d35",
+    "state": "Tamil Nadu",
+    "district": "THANJAVUR",
+    "loctype": "TALUK"
+  },
+  "THANJAVUR_THIRUVIDAIMARUDHUR": {
+    "locuuid": "9fb72a96-e6a8-4c0f-af01-b391cd523045",
+    "parentuuid": "c72ed640-bd58-400d-a30e-6bddc3b05d35",
+    "state": "Tamil Nadu",
+    "district": "THANJAVUR",
+    "loctype": "TALUK"
+  },
+  "THE NILGIRIS": {
+    "locuuid": "7418cfa2-6c97-4984-b1ef-8ae1a3b4010b",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "THE NILGIRIS",
+    "loctype": "DISTRICT"
+  },
+  "THE NILGIRIS_GUDALUR": {
+    "locuuid": "a8b95a3b-9707-43cc-abce-7d440ecd9f71",
+    "parentuuid": "7418cfa2-6c97-4984-b1ef-8ae1a3b4010b",
+    "state": "Tamil Nadu",
+    "district": "THE NILGIRIS",
+    "loctype": "TALUK"
+  },
+  "THE NILGIRIS_KOTAGIRI": {
+    "locuuid": "92c5cd85-fecc-4b71-966b-1bb02c7ef2b1",
+    "parentuuid": "7418cfa2-6c97-4984-b1ef-8ae1a3b4010b",
+    "state": "Tamil Nadu",
+    "district": "THE NILGIRIS",
+    "loctype": "TALUK"
+  },
+  "THE NILGIRIS_KUNDAH": {
+    "locuuid": "31519c38-a33a-46d6-a494-32532ae0d973",
+    "parentuuid": "7418cfa2-6c97-4984-b1ef-8ae1a3b4010b",
+    "state": "Tamil Nadu",
+    "district": "THE NILGIRIS",
+    "loctype": "TALUK"
+  },
+  "THE NILGIRIS_PANTHALUR": {
+    "locuuid": "399eaca7-8d8a-470b-865d-47e99150f710",
+    "parentuuid": "7418cfa2-6c97-4984-b1ef-8ae1a3b4010b",
+    "state": "Tamil Nadu",
+    "district": "THE NILGIRIS",
+    "loctype": "TALUK"
+  },
+  "THE NILGIRIS_UDHAGAMANDALAM": {
+    "locuuid": "aa836f06-49fb-4239-ac38-c2a31d3323db",
+    "parentuuid": "7418cfa2-6c97-4984-b1ef-8ae1a3b4010b",
+    "state": "Tamil Nadu",
+    "district": "THE NILGIRIS",
+    "loctype": "TALUK"
+  },
+  "THE NILGIRIS_COONOOR": {
+    "locuuid": "87aa32d5-2295-4e39-bba8-8e97f18ac8e3",
+    "parentuuid": "7418cfa2-6c97-4984-b1ef-8ae1a3b4010b",
+    "state": "Tamil Nadu",
+    "district": "THE NILGIRIS",
+    "loctype": "TALUK"
+  },
+  "THENI": {
+    "locuuid": "012e915f-eab3-4235-be36-d6bb2374c9e8",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "THENI",
+    "loctype": "DISTRICT"
+  },
+  "THENI_BODINAYAKANUR": {
+    "locuuid": "d3f456e2-3542-48d1-b242-528c5bdd6f5e",
+    "parentuuid": "012e915f-eab3-4235-be36-d6bb2374c9e8",
+    "state": "Tamil Nadu",
+    "district": "THENI",
+    "loctype": "TALUK"
+  },
+  "THENI_AUNDIPATTI": {
+    "locuuid": "ee9ec43e-70f7-41b2-b024-285a3c1991c8",
+    "parentuuid": "012e915f-eab3-4235-be36-d6bb2374c9e8",
+    "state": "Tamil Nadu",
+    "district": "THENI",
+    "loctype": "TALUK"
+  },
+  "THENI_PERIYAKULAM": {
+    "locuuid": "c4ce601c-6cd9-4288-a76f-8125d766ccd2",
+    "parentuuid": "012e915f-eab3-4235-be36-d6bb2374c9e8",
+    "state": "Tamil Nadu",
+    "district": "THENI",
+    "loctype": "TALUK"
+  },
+  "THENI_UTHAMAPALAYAM": {
+    "locuuid": "149d198a-d3b9-4e5c-8fa1-cb6e541ee852",
+    "parentuuid": "012e915f-eab3-4235-be36-d6bb2374c9e8",
+    "state": "Tamil Nadu",
+    "district": "THENI",
+    "loctype": "TALUK"
+  },
+  "THIRUVARUR": {
+    "locuuid": "82bc2daa-a390-437c-b638-f2f06b29a92d",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "THIRUVARUR",
+    "loctype": "DISTRICT"
+  },
+  "TIRUNELVELI": {
+    "locuuid": "2851fa1e-0a7a-4257-bd4b-56f7f44d63bf",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "TIRUNELVELI",
+    "loctype": "DISTRICT"
+  },
+  "TIRUNELVELI_PALAYANKOTTAI": {
+    "locuuid": "20a70d10-c983-4f1b-a855-1b3ca2a51a38",
+    "parentuuid": "2851fa1e-0a7a-4257-bd4b-56f7f44d63bf",
+    "state": "Tamil Nadu",
+    "district": "TIRUNELVELI",
+    "loctype": "TALUK"
+  },
+  "TIRUNELVELI_AMBASAMUDRAM": {
+    "locuuid": "632b4f18-ff88-46fd-97d7-aa62f89c389f",
+    "parentuuid": "2851fa1e-0a7a-4257-bd4b-56f7f44d63bf",
+    "state": "Tamil Nadu",
+    "district": "TIRUNELVELI",
+    "loctype": "TALUK"
+  },
+  "TIRUNELVELI_RADHAPURAM": {
+    "locuuid": "57ce21c0-b73b-43e8-bf86-e9e8e450dcd9",
+    "parentuuid": "2851fa1e-0a7a-4257-bd4b-56f7f44d63bf",
+    "state": "Tamil Nadu",
+    "district": "TIRUNELVELI",
+    "loctype": "TALUK"
+  },
+  "TIRUNELVELI_NANGUNERI": {
+    "locuuid": "c9590b5a-1236-4658-9c76-3626912d0ae9",
+    "parentuuid": "2851fa1e-0a7a-4257-bd4b-56f7f44d63bf",
+    "state": "Tamil Nadu",
+    "district": "TIRUNELVELI",
+    "loctype": "TALUK"
+  },
+  "TIRUNELVELI_CHERANMAHADEVI": {
+    "locuuid": "8f565c9f-896a-4f25-bcb4-ec3f240da497",
+    "parentuuid": "2851fa1e-0a7a-4257-bd4b-56f7f44d63bf",
+    "state": "Tamil Nadu",
+    "district": "TIRUNELVELI",
+    "loctype": "TALUK"
+  },
+  "TIRUNELVELI_MANUR": {
+    "locuuid": "3eaf8137-165e-4f56-bfc5-8df5dd6fc879",
+    "parentuuid": "2851fa1e-0a7a-4257-bd4b-56f7f44d63bf",
+    "state": "Tamil Nadu",
+    "district": "TIRUNELVELI",
+    "loctype": "TALUK"
+  },
+  "TIRUNELVELI_THIRUNELVELI": {
+    "locuuid": "9250cd5e-347e-454d-881d-48ad25a8e658",
+    "parentuuid": "2851fa1e-0a7a-4257-bd4b-56f7f44d63bf",
+    "state": "Tamil Nadu",
+    "district": "TIRUNELVELI",
+    "loctype": "TALUK"
+  },
+  "TIRUNELVELI_TISAIYANVILAI": {
+    "locuuid": "82b89e5f-6040-4326-8a55-e22e9d3278a5",
+    "parentuuid": "2851fa1e-0a7a-4257-bd4b-56f7f44d63bf",
+    "state": "Tamil Nadu",
+    "district": "TIRUNELVELI",
+    "loctype": "TALUK"
+  },
+  "TIRUPPUR": {
+    "locuuid": "c0b90526-4902-457e-bad5-275b4d69a41f",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "TIRUPPUR",
+    "loctype": "DISTRICT"
+  },
+  "TIRUPPUR_AVINASHI": {
+    "locuuid": "379fb8c1-e0cc-48be-87e7-70feffef0586",
+    "parentuuid": "c0b90526-4902-457e-bad5-275b4d69a41f",
+    "state": "Tamil Nadu",
+    "district": "TIRUPPUR",
+    "loctype": "TALUK"
+  },
+  "TIRUPPUR_KANGEYAM": {
+    "locuuid": "16360125-b486-4918-bae6-a238007fb722",
+    "parentuuid": "c0b90526-4902-457e-bad5-275b4d69a41f",
+    "state": "Tamil Nadu",
+    "district": "TIRUPPUR",
+    "loctype": "TALUK"
+  },
+  "TIRUPPUR_TIRUPPUR NORTH": {
+    "locuuid": "788e40ba-8739-4d05-a597-c6253a4fce51",
+    "parentuuid": "c0b90526-4902-457e-bad5-275b4d69a41f",
+    "state": "Tamil Nadu",
+    "district": "TIRUPPUR",
+    "loctype": "TALUK"
+  },
+  "TIRUPPUR_UTHUKKULI": {
+    "locuuid": "d112c029-bfca-431d-b97b-68f4fddfd9e2",
+    "parentuuid": "c0b90526-4902-457e-bad5-275b4d69a41f",
+    "state": "Tamil Nadu",
+    "district": "TIRUPPUR",
+    "loctype": "TALUK"
+  },
+  "TIRUPPUR_DHARAPURAM": {
+    "locuuid": "b922078d-f5a8-4a9f-abb1-56f5be82e73d",
+    "parentuuid": "c0b90526-4902-457e-bad5-275b4d69a41f",
+    "state": "Tamil Nadu",
+    "district": "TIRUPPUR",
+    "loctype": "TALUK"
+  },
+  "TIRUPPUR_MADATHUKKULAM": {
+    "locuuid": "d7e49c53-1a6b-4fce-a909-ddd10f238ea2",
+    "parentuuid": "c0b90526-4902-457e-bad5-275b4d69a41f",
+    "state": "Tamil Nadu",
+    "district": "TIRUPPUR",
+    "loctype": "TALUK"
+  },
+  "TIRUPPUR_PALLADAM": {
+    "locuuid": "83aeee0e-af43-4efc-9f8e-fc781443c388",
+    "parentuuid": "c0b90526-4902-457e-bad5-275b4d69a41f",
+    "state": "Tamil Nadu",
+    "district": "TIRUPPUR",
+    "loctype": "TALUK"
+  },
+  "TIRUPPUR_TIRUPPUR SOUTH": {
+    "locuuid": "fba80794-778e-4343-9da3-3f945d623156",
+    "parentuuid": "c0b90526-4902-457e-bad5-275b4d69a41f",
+    "state": "Tamil Nadu",
+    "district": "TIRUPPUR",
+    "loctype": "TALUK"
+  },
+  "TIRUPPUR_UDUMALPET": {
+    "locuuid": "352f2436-790d-4e40-8e63-d3b598415a1b",
+    "parentuuid": "c0b90526-4902-457e-bad5-275b4d69a41f",
+    "state": "Tamil Nadu",
+    "district": "TIRUPPUR",
+    "loctype": "TALUK"
+  },
+  "VILLUPURAM": {
+    "locuuid": "479dc66b-c62f-4102-935b-d799901e61c3",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "VILLUPURAM",
+    "loctype": "DISTRICT"
+  },
+  "VILLUPURAM_TIRUVENNAINALLUR": {
+    "locuuid": "d35d246c-9b6a-4ba5-b76a-6f4858382120",
+    "parentuuid": "479dc66b-c62f-4102-935b-d799901e61c3",
+    "state": "Tamil Nadu",
+    "district": "VILLUPURAM",
+    "loctype": "TALUK"
+  },
+  "VILLUPURAM_GINGEE": {
+    "locuuid": "ffecabd9-ce44-4355-bf52-5ccedb7d892f",
+    "parentuuid": "479dc66b-c62f-4102-935b-d799901e61c3",
+    "state": "Tamil Nadu",
+    "district": "VILLUPURAM",
+    "loctype": "TALUK"
+  },
+  "VILLUPURAM_KANDACHIPURAM": {
+    "locuuid": "57e1ed57-a3ca-4880-8038-36cad14d4a3d",
+    "parentuuid": "479dc66b-c62f-4102-935b-d799901e61c3",
+    "state": "Tamil Nadu",
+    "district": "VILLUPURAM",
+    "loctype": "TALUK"
+  },
+  "VILLUPURAM_MARAKKANAM": {
+    "locuuid": "0c4c7c76-e503-4d64-b350-49ae1427e62e",
+    "parentuuid": "479dc66b-c62f-4102-935b-d799901e61c3",
+    "state": "Tamil Nadu",
+    "district": "VILLUPURAM",
+    "loctype": "TALUK"
+  },
+  "VILLUPURAM_MELMALAIYANAUR": {
+    "locuuid": "2efa71ec-9516-40f3-a9a9-d89b34ea4ddb",
+    "parentuuid": "479dc66b-c62f-4102-935b-d799901e61c3",
+    "state": "Tamil Nadu",
+    "district": "VILLUPURAM",
+    "loctype": "TALUK"
+  },
+  "VILLUPURAM_TINDIVANAM": {
+    "locuuid": "8a6a3328-1f67-4fbe-8476-9d752a9b1897",
+    "parentuuid": "479dc66b-c62f-4102-935b-d799901e61c3",
+    "state": "Tamil Nadu",
+    "district": "VILLUPURAM",
+    "loctype": "TALUK"
+  },
+  "VILLUPURAM_VANUR": {
+    "locuuid": "5c4a2bfc-0c98-4f39-8b40-d36ef48943ba",
+    "parentuuid": "479dc66b-c62f-4102-935b-d799901e61c3",
+    "state": "Tamil Nadu",
+    "district": "VILLUPURAM",
+    "loctype": "TALUK"
+  },
+  "VILLUPURAM_VIKKIRAVANDI": {
+    "locuuid": "543e0d47-d42b-45c9-83e9-ee56e6e013d8",
+    "parentuuid": "479dc66b-c62f-4102-935b-d799901e61c3",
+    "state": "Tamil Nadu",
+    "district": "VILLUPURAM",
+    "loctype": "TALUK"
+  },
+  "VIRUDHUNAGAR": {
+    "locuuid": "768c1563-730a-4060-8e8e-70d763d2d5b0",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "VIRUDHUNAGAR",
+    "loctype": "DISTRICT"
+  },
+  "VIRUDHUNAGAR_SATTUR": {
+    "locuuid": "6f71cff7-a267-4b04-a8bd-1a5b6a2d3544",
+    "parentuuid": "768c1563-730a-4060-8e8e-70d763d2d5b0",
+    "state": "Tamil Nadu",
+    "district": "VIRUDHUNAGAR",
+    "loctype": "TALUK"
+  },
+  "VIRUDHUNAGAR_SRIVLLIPUTHUR": {
+    "locuuid": "935905c3-620c-402b-b992-0fb5aafc6aba",
+    "parentuuid": "768c1563-730a-4060-8e8e-70d763d2d5b0",
+    "state": "Tamil Nadu",
+    "district": "VIRUDHUNAGAR",
+    "loctype": "TALUK"
+  },
+  "VIRUDHUNAGAR_VEMBAKOTTAI": {
+    "locuuid": "eafbb285-1aa8-49c4-8065-e6c501d38214",
+    "parentuuid": "768c1563-730a-4060-8e8e-70d763d2d5b0",
+    "state": "Tamil Nadu",
+    "district": "VIRUDHUNAGAR",
+    "loctype": "TALUK"
+  },
+  "VIRUDHUNAGAR_ARUPPUKOTTAI": {
+    "locuuid": "6a95f711-1a71-4a0e-bcaa-fdf36b8c25c7",
+    "parentuuid": "768c1563-730a-4060-8e8e-70d763d2d5b0",
+    "state": "Tamil Nadu",
+    "district": "VIRUDHUNAGAR",
+    "loctype": "TALUK"
+  },
+  "VIRUDHUNAGAR_KARIYAPATTI": {
+    "locuuid": "dc8c4609-5e64-49df-90b3-4851b1683fd7",
+    "parentuuid": "768c1563-730a-4060-8e8e-70d763d2d5b0",
+    "state": "Tamil Nadu",
+    "district": "VIRUDHUNAGAR",
+    "loctype": "TALUK"
+  },
+  "VIRUDHUNAGAR_RAJAPALAYAM": {
+    "locuuid": "81401037-c029-4231-a1a1-f8e4fae16677",
+    "parentuuid": "768c1563-730a-4060-8e8e-70d763d2d5b0",
+    "state": "Tamil Nadu",
+    "district": "VIRUDHUNAGAR",
+    "loctype": "TALUK"
+  },
+  "VIRUDHUNAGAR_SIVAKASI": {
+    "locuuid": "0b9477aa-2f74-4ff0-a8f9-516702bd9737",
+    "parentuuid": "768c1563-730a-4060-8e8e-70d763d2d5b0",
+    "state": "Tamil Nadu",
+    "district": "VIRUDHUNAGAR",
+    "loctype": "TALUK"
+  },
+  "VIRUDHUNAGAR_TIRUCHULI": {
+    "locuuid": "6d365044-03b4-4217-b138-3d63bae20ab5",
+    "parentuuid": "768c1563-730a-4060-8e8e-70d763d2d5b0",
+    "state": "Tamil Nadu",
+    "district": "VIRUDHUNAGAR",
+    "loctype": "TALUK"
+  },
+  "VIRUDHUNAGAR_VARATTIRAYIRUPPU": {
+    "locuuid": "d6276159-d84a-4726-9382-40bb37d85f76",
+    "parentuuid": "768c1563-730a-4060-8e8e-70d763d2d5b0",
+    "state": "Tamil Nadu",
+    "district": "VIRUDHUNAGAR",
+    "loctype": "TALUK"
+  },
+  "CHENGALPATTU": {
+    "locuuid": "70f2da31-929b-4977-8610-da37d3a3be73",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "CHENGALPATTU",
+    "loctype": "DISTRICT"
+  },
+  "CHENGALPATTU_TAMBARAM": {
+    "locuuid": "39252733-2bf3-4056-a179-1305cf21d641",
+    "parentuuid": "70f2da31-929b-4977-8610-da37d3a3be73",
+    "state": "Tamil Nadu",
+    "district": "CHENGALPATTU",
+    "loctype": "TALUK"
+  },
+  "CHENGALPATTU_THIRUKKALUKUNDRAM": {
+    "locuuid": "751b6177-45bc-4c18-8c8a-2a734192f898",
+    "parentuuid": "70f2da31-929b-4977-8610-da37d3a3be73",
+    "state": "Tamil Nadu",
+    "district": "CHENGALPATTU",
+    "loctype": "TALUK"
+  },
+  "CHENGALPATTU_THIRUPPORUR": {
+    "locuuid": "ac3deff2-dd67-4388-8fbd-2fe105c60c0e",
+    "parentuuid": "70f2da31-929b-4977-8610-da37d3a3be73",
+    "state": "Tamil Nadu",
+    "district": "CHENGALPATTU",
+    "loctype": "TALUK"
+  },
+  "CHENGALPATTU_VANDALUR": {
+    "locuuid": "26631f61-973b-43da-a8dd-603ef2631c7f",
+    "parentuuid": "70f2da31-929b-4977-8610-da37d3a3be73",
+    "state": "Tamil Nadu",
+    "district": "CHENGALPATTU",
+    "loctype": "TALUK"
+  },
+  "CHENGALPATTU_CHEYYUR": {
+    "locuuid": "c1fd19ec-32e1-4c88-869a-f80c559e9b12",
+    "parentuuid": "70f2da31-929b-4977-8610-da37d3a3be73",
+    "state": "Tamil Nadu",
+    "district": "CHENGALPATTU",
+    "loctype": "TALUK"
+  },
+  "CHENGALPATTU_MADHURANTAKAM": {
+    "locuuid": "2cc3d0fe-0596-40e7-b712-c8feca38c6e7",
+    "parentuuid": "70f2da31-929b-4977-8610-da37d3a3be73",
+    "state": "Tamil Nadu",
+    "district": "CHENGALPATTU",
+    "loctype": "TALUK"
+  },
+  "CHENGALPATTU_PALLAVARAM": {
+    "locuuid": "e6eeb664-b802-4676-9c46-f3cf6bce28df",
+    "parentuuid": "70f2da31-929b-4977-8610-da37d3a3be73",
+    "state": "Tamil Nadu",
+    "district": "CHENGALPATTU",
+    "loctype": "TALUK"
+  },
+  "TIRUPATHUR": {
+    "locuuid": "95c58d7f-5c9a-4448-9d6b-1a55356b3a1b",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "TIRUPATHUR",
+    "loctype": "DISTRICT"
+  },
+  "TIRUPATHUR_AMBUR": {
+    "locuuid": "6ca37202-4dba-422f-8ffd-8f6f4f898408",
+    "parentuuid": "95c58d7f-5c9a-4448-9d6b-1a55356b3a1b",
+    "state": "Tamil Nadu",
+    "district": "TIRUPATHUR",
+    "loctype": "TALUK"
+  },
+  "TIRUPATHUR_TIRUPATTUR": {
+    "locuuid": "38c95bcb-a1eb-4b9a-b108-10fee7e0e0b5",
+    "parentuuid": "95c58d7f-5c9a-4448-9d6b-1a55356b3a1b",
+    "state": "Tamil Nadu",
+    "district": "TIRUPATHUR",
+    "loctype": "TALUK"
+  },
+  "TIRUPATHUR_VANIYAMBADI": {
+    "locuuid": "1249d66c-b9b2-4a3f-88b3-85dbd6b4c387",
+    "parentuuid": "95c58d7f-5c9a-4448-9d6b-1a55356b3a1b",
+    "state": "Tamil Nadu",
+    "district": "TIRUPATHUR",
+    "loctype": "TALUK"
+  },
+  "TIRUPATHUR_NATRAMPALLI": {
+    "locuuid": "1d420697-359a-4d8a-8473-c58093ffdcc2",
+    "parentuuid": "95c58d7f-5c9a-4448-9d6b-1a55356b3a1b",
+    "state": "Tamil Nadu",
+    "district": "TIRUPATHUR",
+    "loctype": "TALUK"
+  },
+  "MAYILADUTHURAI": {
+    "locuuid": "811b73a2-6b19-47be-8792-a78d4a0c26f4",
+    "parentuuid": "e98cd5b7-6556-4c0f-a778-3429e1c14a6b",
+    "state": "Tamil Nadu",
+    "district": "MAYILADUTHURAI",
+    "loctype": "DISTRICT"
+  },
+  "MAYILADUTHURAI_THARANGAMBADI": {
+    "locuuid": "85b9b688-feef-4231-9bd0-4ddba9f515b6",
+    "parentuuid": "811b73a2-6b19-47be-8792-a78d4a0c26f4",
+    "state": "Tamil Nadu",
+    "district": "MAYILADUTHURAI",
+    "loctype": "TALUK"
+  },
+  "MAYILADUTHURAI_KUTHALAM": {
+    "locuuid": "a37356de-c80a-4d1f-b175-1b59f0cdcdbb",
+    "parentuuid": "811b73a2-6b19-47be-8792-a78d4a0c26f4",
+    "state": "Tamil Nadu",
+    "district": "MAYILADUTHURAI",
+    "loctype": "TALUK"
+  },
+  "MAYILADUTHURAI_SIRKAZHI": {
+    "locuuid": "3220e5d9-d5fd-4729-a4e6-d02a4381a810",
+    "parentuuid": "811b73a2-6b19-47be-8792-a78d4a0c26f4",
+    "state": "Tamil Nadu",
+    "district": "MAYILADUTHURAI",
+    "loctype": "TALUK"
+  }
+}
